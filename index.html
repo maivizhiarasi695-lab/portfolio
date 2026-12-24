@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Maivizhiarasi N., BSc CSDA student">
+    <title>Maivizhiarasi N. | CSDA Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-orbs" aria-hidden="true">
+        <span></span><span></span><span></span>
+    </div>
+
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a href="#home" class="logo" aria-label="Go to home">M<span>.</span>N</a>
+            <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a class="nav-link active" href="#home">Home</a></li>
+                <li><a class="nav-link" href="#about">About</a></li>
+                <li><a class="nav-link" href="#education">Education</a></li>
+                <li><a class="nav-link" href="#skills">Skills</a></li>
+                <li><a class="nav-link" href="#projects">Projects</a></li>
+                <li><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="home section" id="home">
+            <div class="home-grid container">
+                <div class="home-content reveal">
+                    <p class="eyebrow"><span></span> Hello, I am</p>
+                    <h1>Maivizhiarasi <span>N.</span></h1>
+                    <h2>CSDA <span class="typing-text" id="typingText"></span></h2>
+                    <p class="home-description">
+                        An enthusiastic 1st-year Computer Science with Data Analytics student,
+                        discovering the power of data and building practical digital solutions.
+                    </p>
+                    <div class="home-actions">
+                        <a href="#projects" class="button button-primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="Maivizhiarasi-N-Resume.txt" class="button button-secondary" download>
+                            <i class="fa-solid fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                    <div class="social-row">
+                        <a class="social-link placeholder-link" href="#" data-label="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a class="social-link placeholder-link" href="#" data-label="GitHub" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a class="social-link" href="mailto:" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="profile-wrap reveal">
+                    <div class="profile-ring">
+                        <div class="profile-image">
+                            <!-- Replace assets/profile-photo.svg with your own photo and keep the same filename -->
+                            <img src="assets/profile-photo.svg" alt="Portrait of Maivizhiarasi N.">
+                        </div>
+                    </div>
+                    <div class="floating-card card-python"><i class="fa-brands fa-python"></i><span>Python</span></div>
+                    <div class="floating-card card-data"><i class="fa-solid fa-chart-simple"></i><span>Data</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="section-kicker">Get to know me</p>
+                    <h2>About <span>Me</span></h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card reveal">
+                        <div class="about-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                        <h3>My Story</h3>
+                        <p>I am an aspiring technology professional passionate about programming, data analytics and continuous learning. I enjoy turning ideas into clear, useful solutions.</p>
+                    </div>
+                    <div class="about-card reveal">
+                        <div class="about-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h3>My Focus</h3>
+                        <p>Currently building strong foundations in Python, databases and analytical thinking while developing communication and problem-solving skills.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="education">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="section-kicker">My learning journey</p>
+                    <h2>Education</h2>
+                </div>
+                <div class="education-card reveal">
+                    <div class="education-mark"><i class="fa-solid fa-building-columns"></i></div>
+                    <div class="education-details">
+                        <span class="education-status">Present</span>
+                        <h3>BSc Computer Science with Data Analytics</h3>
+                        <p class="college"><i class="fa-solid fa-location-dot"></i> KPR College of Arts Science and Research</p>
+                        <p>UG 1st Year</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="section-kicker">What I can do</p>
+                    <h2>My <span>Skills</span></h2>
+                </div>
+                <div class="skills-grid">
+                    <article class="skill-card reveal">
+                        <div class="skill-top"><span class="skill-icon python"><i class="fa-brands fa-python"></i></span><h3>Python</h3><strong>75%</strong></div>
+                        <div class="progress"><span data-progress="75"></span></div>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-top"><span class="skill-icon sql"><i class="fa-solid fa-database"></i></span><h3>SQL</h3><strong>70%</strong></div>
+                        <div class="progress"><span data-progress="70"></span></div>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-top"><span class="skill-icon excel"><i class="fa-solid fa-file-excel"></i></span><h3>Excel</h3><strong>80%</strong></div>
+                        <div class="progress"><span data-progress="80"></span></div>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-top"><span class="skill-icon communication"><i class="fa-solid fa-comments"></i></span><h3>Communication</h3><strong>85%</strong></div>
+                        <div class="progress"><span data-progress="85"></span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="section-kicker">Selected work</p>
+                    <h2>My <span>Projects</span></h2>
+                </div>
+                <div class="project-grid">
+                    <article class="project-card reveal">
+                        <div class="project-art art-purple"><i class="fa-solid fa-chart-pie"></i></div>
+                        <div class="project-content">
+                            <span>Data Analytics</span>
+                            <h3>Student Performance Analysis</h3>
+                            <p>An academic project to explore and visualize student marks using Python and Excel.</p>
+                            <div class="project-tags"><b>Python</b><b>Excel</b></div>
+                        </div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-art art-blue"><i class="fa-solid fa-database"></i></div>
+                        <div class="project-content">
+                            <span>Database</span>
+                            <h3>College Data Organizer</h3>
+                            <p>A structured database project for organizing student and course information with SQL queries.</p>
+                            <div class="project-tags"><b>SQL</b><b>Database</b></div>
+                        </div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-art art-pink"><i class="fa-solid fa-lightbulb"></i></div>
+                        <div class="project-content">
+                            <span>Coming Soon</span>
+                            <h3>Python Mini Project</h3>
+                            <p>A practical beginner project that demonstrates Python logic and problem-solving skills.</p>
+                            <div class="project-tags"><b>Python</b><b>Logic</b></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="certifications">
+            <div class="container certifications-grid">
+                <div>
+                    <div class="section-heading compact reveal">
+                        <p class="section-kicker">My achievements</p>
+                        <h2>Certifications</h2>
+                    </div>
+                    <article class="certificate-card reveal">
+                        <div class="certificate-icon"><i class="fa-solid fa-award"></i></div>
+                        <div><h3>Technical Certification</h3><p>Add your course certificate here</p></div>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </article>
+                    <article class="certificate-card reveal">
+                        <div class="certificate-icon"><i class="fa-solid fa-medal"></i></div>
+                        <div><h3>Academic Achievement</h3><p>Add your award or achievement here</p></div>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </article>
+                </div>
+                <div>
+                    <div class="section-heading compact reveal">
+                        <p class="section-kicker">Communication</p>
+                        <h2>Languages</h2>
+                    </div>
+                    <div class="language-list">
+                        <article class="language-card reveal"><span>T</span><div><h3>Tamil</h3><p>Native</p></div></article>
+                        <article class="language-card reveal"><span>E</span><div><h3>English</h3><p>Professional</p></div></article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="section-kicker">Let us connect</p>
+                    <h2>Contact <span>Me</span></h2>
+                </div>
+                <div class="contact-card reveal">
+                    <div class="contact-copy">
+                        <h3>Have a question or opportunity?</h3>
+                        <p>I would be happy to connect and learn from you.</p>
+                    </div>
+                    <div class="contact-links">
+                        <a href="mailto:" class="contact-link"><i class="fa-solid fa-envelope"></i><span><small>Email</small>Send an email</span></a>
+                        <a href="#" class="contact-link placeholder-link" data-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i><span><small>LinkedIn</small>Add profile URL</span></a>
+                        <a href="#" class="contact-link placeholder-link" data-label="GitHub"><i class="fa-brands fa-github"></i><span><small>GitHub</small>Add profile URL</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="footer-logo">M<span>.</span>N</a>
+            <p>&copy; <span id="currentYear"></span> Maivizhiarasi N. All rights reserved.</p>
+            <a href="#home" class="back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Link placeholder — update it in index.html</div>
+    <script src="script.js"></script>
+</body>
+</html>
